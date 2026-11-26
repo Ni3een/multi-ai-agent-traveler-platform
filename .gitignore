@@ -1,0 +1,26 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+travel/
+langgraph_env3/
+
+# Frontend
+node_modules/
+.next/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
